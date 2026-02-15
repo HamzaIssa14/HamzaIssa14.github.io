@@ -1,0 +1,78 @@
+baseURL = "https://yourdomain.dev/"  # CHANGE THIS
+languageCode = "en-us"
+title = "Hamza Issa"
+theme = "hello-friend-ng"
+PygmentsCodeFences = true
+PygmentsStyle = "monokai"
+
+[pagination]
+  pagerSize = 10
+
+[permalinks]
+  posts = "/posts/:year/:month/:title/"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  series = "series"
+
+[params]
+  description = "Software engineer at AWS. Writing about distributed systems, databases, and building things from scratch."
+  homeSubtitle = "Software Engineer @ AWS | Distributed Systems & Databases"
+  homeSubtitleExtra = "A place where I write about what I'm learning, building, and figuring out."
+  dateform = "Jan 2, 2006"
+  dateformShort = "Jan 2"
+  dateformNum = "2006-01-02"
+  enableThemeToggle = true
+  enableReadingTime = true
+  enableSharingButtons = false
+
+  [params.author]
+    name = "Hamza Issa"
+
+  [params.logo]
+    logoMark = ">"
+    logoText = "$ cd /home/hamza/"
+    logoHomeLink = "/"
+    logoCursorColor = "#67a2c9"
+    logoCursorAnimate = "2s"
+
+
+  [params.footer]
+    trademark = 2026
+    rss = false
+    copyright = false
+    author = true
+
+  [[params.social]]
+    name = "github"
+    url = "https://github.com/yourusername"  # CHANGE THIS
+
+  [[params.social]]
+    name = "linkedin"
+    url = "https://linkedin.com/in/yourusername"  # CHANGE THIS
+
+[menu]
+  [[menu.main]]
+    identifier = "blog"
+    name = "Blog"
+    url = "posts/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "project-log"
+    name = "Project Log"
+    url = "project-log/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "tags/"
+    weight = 30
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About Me"
+    url = "about/"
+    weight = 40

@@ -1,0 +1,18 @@
+{{ define "main" }}
+    {{ $paginator := .Paginate .Data.Pages }}
+
+    <div class="content">
+        <main class="posts">
+            <h1>Tags</h1>
+            <p style="opacity: 0.7; margin-top: -0.5em; margin-bottom: 2em;">Click on a tag to see posts I've written on the subject.</p>
+
+            <div class="tags-list" style="display: flex; flex-wrap: wrap; gap: 0.5em;">
+                {{ range .Data.Terms.Alphabetical }}
+                    <a href="{{ .Page.Permalink }}" style="padding: 0.3em 0.8em; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.9em;">
+                        {{ .Page.Title }} <span style="opacity: 0.5;">({{ .Count }})</span>
+                    </a>
+                {{ end }}
+            </div>
+        </main>
+    </div>
+{{ end }}
