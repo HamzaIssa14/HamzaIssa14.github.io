@@ -19,7 +19,7 @@ PygmentsStyle = "monokai"
 [params]
   description = "Software engineer at AWS. Writing about distributed systems, databases, and building things from scratch."
   homeSubtitle = "Software Engineer @ AWS | Distributed Systems & Databases"
-  homeSubtitleExtra = "A place where I write about what I'm learning, building, and figuring out."
+  homeSubtitleExtra = "This is a place where I write about what I'm learning, building, and figuring out."
   dateform = "Jan 2, 2006"
   dateformShort = "Jan 2"
   dateformNum = "2006-01-02"
